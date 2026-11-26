@@ -1,0 +1,16 @@
+{
+  "id": "urban-wind",
+  "name": "城市侧风",
+  "difficulty": 4,
+  "course": "square",
+  "durationSeconds": 12,
+  "drone": { "mass": 1.5, "batteryMah": 5000 },
+  "wind": { "mean": [0, 4, 0], "turbulenceSigma": 0.5 },
+  "obstacles": [
+    { "kind": "tower", "center": [2, -3] },
+    { "kind": "pipe", "center": [0, -2] }
+  ],
+  "scoring": {
+    "weights": { "time": 0.2, "deviation": 0.25, "energy": 0.15, "collision": 0.25, "smooth": 0.15 }
+  }
+}

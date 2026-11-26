@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.16.1
+
+      - name: Install frozen dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build TypeScript and web
+        run: pnpm build && pnpm build:web
+
+      - name: Test all 11 packages
+        run: pnpm test
+
+      - name: Benchmark six levels
+        run: pnpm bench --out artifacts/bench.json
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Baseline mutation selfcheck
+        run: pnpm selfcheck
+
+      - name: Coverage gates
+        run: pnpm test:coverage
+
+      - name: Upload benchmark JSON
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bench-report
+          path: artifacts/bench.json
+          if-no-files-found: warn
+
+      - name: Upload LCOV and coverage summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: |
+            coverage/lcov.info
+            coverage/summary.json
+          if-no-files-found: warn
+
+      - name: Upload web production build
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-dist
+          path: apps/web/dist/
+          if-no-files-found: warn

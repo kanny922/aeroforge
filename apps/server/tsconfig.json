@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "types": ["node"]
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../../packages/sim-core" },
+    { "path": "../../packages/control" },
+    { "path": "../../packages/estimation" },
+    { "path": "../../packages/mission" },
+    { "path": "../../packages/protocol" },
+    { "path": "../../packages/adapters" }
+  ]
+}

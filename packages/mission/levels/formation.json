@@ -1,0 +1,14 @@
+{
+  "id": "formation",
+  "name": "三机编队",
+  "difficulty": 5,
+  "course": "square",
+  "durationSeconds": 12,
+  "drone": { "mass": 1.5, "batteryMah": 5000 },
+  "wind": { "mean": [0, 0, 0], "turbulenceSigma": 0 },
+  "obstacles": [],
+  "formation": { "count": 3, "spacing": 2 },
+  "scoring": {
+    "weights": { "time": 0.2, "deviation": 0.2, "energy": 0.15, "collision": 0.25, "smooth": 0.2 }
+  }
+}

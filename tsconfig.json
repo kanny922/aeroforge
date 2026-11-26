@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/sim-core" },
+    { "path": "packages/sensors" },
+    { "path": "packages/estimation" },
+    { "path": "packages/control" },
+    { "path": "packages/planning" },
+    { "path": "packages/cli" },
+    { "path": "packages/mission" },
+    { "path": "packages/protocol" },
+    { "path": "packages/adapters" },
+    { "path": "apps/server" }
+  ]
+}

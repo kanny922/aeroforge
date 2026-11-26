@@ -1,0 +1,13 @@
+{
+  "id": "square-01",
+  "name": "方形航线",
+  "difficulty": 2,
+  "course": "square",
+  "durationSeconds": 12,
+  "drone": { "mass": 1.5, "batteryMah": 5000 },
+  "wind": { "mean": [0, 0, 0], "turbulenceSigma": 0 },
+  "obstacles": [],
+  "scoring": {
+    "weights": { "time": 0.25, "deviation": 0.25, "energy": 0.15, "collision": 0.2, "smooth": 0.15 }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@aeroforge/control",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "node --test \"dist/**/*.test.js\""
+  },
+  "dependencies": {
+    "@aeroforge/sim-core": "workspace:*",
+    "@aeroforge/sensors": "workspace:*",
+    "@aeroforge/estimation": "workspace:*",
+    "@aeroforge/planning": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^24.10.1"
+  }
+}

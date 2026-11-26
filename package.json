@@ -1,0 +1,24 @@
+{
+  "name": "aeroforge",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "test": "node --test \"packages/*/dist/**/*.test.js\" \"apps/web/dist-core/**/*.test.js\" \"apps/server/dist/**/*.test.js\" --test-reporter=dot",
+    "test:coverage": "node scripts/coverage.mjs",
+    "selfcheck": "node scripts/selfcheck-baseline.mjs",
+    "bench": "node packages/cli/dist/cli.js bench --level \"mission/levels/*.json\" --controller cascade-pid --runs 10",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "build:web": "pnpm --dir apps/web exec vite build",
+    "verify": "pnpm build && pnpm test && pnpm bench && pnpm lint"
+  },
+  "devDependencies": {
+    "@aeroforge/cli": "workspace:*",
+    "eslint": "10.15.0",
+    "prettier": "3.10.1",
+    "typescript": "^5.9.3"
+  }
+}

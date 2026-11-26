@@ -1,0 +1,35 @@
+{
+  "name": "@aeroforge/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "test": "tsc -p tsconfig.core.json && node --test \"dist-core/**/*.test.js\""
+  },
+  "dependencies": {
+    "@aeroforge/control": "workspace:*",
+    "@aeroforge/estimation": "workspace:*",
+    "@aeroforge/planning": "workspace:*",
+    "@aeroforge/sensors": "workspace:*",
+    "@aeroforge/sim-core": "workspace:*",
+    "@react-three/fiber": "^8.17.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^24.10.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0"
+  }
+}

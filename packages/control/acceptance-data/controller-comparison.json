@@ -1,0 +1,29 @@
+[
+  {
+    "controller": "cascade-pid",
+    "duration": 10.666666666666666,
+    "maxDeviation": 0.534399516786376,
+    "rmsDeviation": 0.3335619084377667,
+    "energyMah": 32.85917246331371,
+    "averageThrust": 15.063910316863453,
+    "divergenceMechanism": ""
+  },
+  {
+    "controller": "se3",
+    "duration": 10.666666666666666,
+    "maxDeviation": 0.23139107973690934,
+    "rmsDeviation": 0.13870458457577073,
+    "energyMah": 32.77920370102938,
+    "averageThrust": 14.915355898628707,
+    "divergenceMechanism": ""
+  },
+  {
+    "controller": "lqr",
+    "duration": 10.666666666666666,
+    "maxDeviation": 136.44174093426008,
+    "rmsDeviation": 69.64368689163722,
+    "energyMah": null,
+    "averageThrust": null,
+    "divergenceMechanism": "GPS 5Hz 噪声→位置误差-力矩直接耦合→泵浦姿态环→速率环饱和翻滚（机理链见 lqr.ts 头部）"
+  }
+]

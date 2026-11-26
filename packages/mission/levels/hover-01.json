@@ -1,0 +1,13 @@
+{
+  "id": "hover-01",
+  "name": "定点悬停",
+  "difficulty": 1,
+  "course": "hover",
+  "durationSeconds": 10,
+  "drone": { "mass": 1.5, "batteryMah": 5000 },
+  "wind": { "mean": [0, 0, 0], "turbulenceSigma": 0 },
+  "obstacles": [],
+  "scoring": {
+    "weights": { "time": 0.3, "deviation": 0.3, "energy": 0.2, "collision": 0.1, "smooth": 0.1 }
+  }
+}

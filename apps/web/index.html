@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="翼境 AeroForge — 面向低空经济的无人机算法验证平台（浏览器 200Hz 物理仿真）" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>翼境 AeroForge</title>
+    <style>
+      /* 首屏占位：避免白屏闪烁（LCP 验收） */
+      html,
+      body,
+      #root {
+        margin: 0;
+        height: 100%;
+        background: #05080f;
+        color: #e6edf7;
+      }
+      .boot-splash {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font: 14px/1.6 system-ui, sans-serif;
+        letter-spacing: 0.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div class="boot-splash">翼境 AEROFORGE · 载入中</div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,2333 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "runsPerLevel": 10,
+  "summaries": [
+    {
+      "levelId": "hover-01",
+      "levelName": "定点悬停",
+      "difficulty": 1,
+      "course": "hover",
+      "controller": "cascade-pid",
+      "meanScore": 94.46187212754778,
+      "stdScore": 0.8190486569895005,
+      "worstScore": 92.38984005284847,
+      "bestScore": 95.12786071472593,
+      "successfulRuns": 10,
+      "divergedRuns": 0,
+      "divergenceRate": 0,
+      "completedRuns": 10,
+      "completionRate": 1,
+      "windDisturbed": false,
+      "stable": true,
+      "runs": [
+        {
+          "seed": 1,
+          "total": 94.36758792614202,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 94.36758792614202,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4367587926142025
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.31636820879646,
+              "maxDeviation": 0.2897943831740437,
+              "averageJerk": 2.6897236221573926
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "total": 92.38984005284847,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.38984005284847,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.23898400528484678
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.359325861520347,
+              "maxDeviation": 0.32882154719198636,
+              "averageJerk": 3.2830479841454596
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "total": 95.09354929038881,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 95.09354929038881,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5093549290388809
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.317661420984354,
+              "maxDeviation": 0.3551107288593012,
+              "averageJerk": 2.4719352128833574
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "total": 95.12786071472593,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 95.12786071472593,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5127860714725933
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.291437906158624,
+              "maxDeviation": 0.24581332966949387,
+              "averageJerk": 2.4616417855822204
+            }
+          ]
+        },
+        {
+          "seed": 5,
+          "total": 94.66133598964382,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 94.66133598964382,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4661335989643816
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.336743713798576,
+              "maxDeviation": 0.2581146758541623,
+              "averageJerk": 2.601599203106855
+            }
+          ]
+        },
+        {
+          "seed": 6,
+          "total": 94.32019490059795,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 94.32019490059795,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.43201949005979473
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.3043473169462,
+              "maxDeviation": 0.4379969465699902,
+              "averageJerk": 2.7039415298206158
+            }
+          ]
+        },
+        {
+          "seed": 7,
+          "total": 94.13078950003528,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 94.13078950003528,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.41307895000352685
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.32456470567546,
+              "maxDeviation": 0.2926020965254093,
+              "averageJerk": 2.7607631499894194
+            }
+          ]
+        },
+        {
+          "seed": 8,
+          "total": 94.40725096029432,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 94.40725096029432,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4407250960294313
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.318995056579645,
+              "maxDeviation": 0.23564081024162162,
+              "averageJerk": 2.6778247119117062
+            }
+          ]
+        },
+        {
+          "seed": 9,
+          "total": 95.10737088760948,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 95.10737088760948,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5107370887609477
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.335816969876973,
+              "maxDeviation": 0.24015234539638486,
+              "averageJerk": 2.467788733717157
+            }
+          ]
+        },
+        {
+          "seed": 10,
+          "total": 95.01294105319184,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 95.01294105319184,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5012941053191836
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 9.2525,
+              "energyMahUsed": 30.331699509036913,
+              "maxDeviation": 0.3085518189575646,
+              "averageJerk": 2.4961176840424493
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "square-01",
+      "levelName": "方形航线",
+      "difficulty": 2,
+      "course": "square",
+      "controller": "cascade-pid",
+      "meanScore": 89.1857317675717,
+      "stdScore": 5.663521868932909,
+      "worstScore": 76.99408171087386,
+      "bestScore": 93.32491975364707,
+      "successfulRuns": 10,
+      "divergedRuns": 0,
+      "divergenceRate": 0,
+      "completedRuns": 10,
+      "completionRate": 1,
+      "windDisturbed": false,
+      "stable": false,
+      "runs": [
+        {
+          "seed": 1,
+          "total": 92.4972641235092,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.4972641235092,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.49981760823394566
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.080551082342424,
+              "maxDeviation": 0.40912271007441575,
+              "averageJerk": 4.2030903585257695
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "total": 76.99408171087386,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 76.99408171087386,
+              "components": {
+                "time": 1,
+                "deviation": 0.5062899700351847,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.2891221639996159
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.82 m，峰值 1.41 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.24025465611347,
+              "maxDeviation": 1.4431953118991687,
+              "averageJerk": 5.265544207421087
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "total": 92.72228062646673,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.72228062646673,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5148187084311145
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.06851856428772,
+              "maxDeviation": 0.2535961723254382,
+              "averageJerk": 4.127445739345392
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "total": 93.32491975364707,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 93.32491975364707,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5549946502431373
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 0,
+                  "startTime": 0,
+                  "endTime": 2.6666666666666665,
+                  "detail": "分段「边 1」平均偏差 0.28 m，峰值 0.51 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.050892274602674,
+              "maxDeviation": 0.5061791741779136,
+              "averageJerk": 3.9248543441384567
+            }
+          ]
+        },
+        {
+          "seed": 5,
+          "total": 92.91842332419354,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.91842332419354,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5278948882795689
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.0917964342915,
+              "maxDeviation": 0.47094854843492084,
+              "averageJerk": 4.061507732667913
+            }
+          ]
+        },
+        {
+          "seed": 6,
+          "total": 87.20761879935264,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 87.20761879935264,
+              "components": {
+                "time": 1,
+                "deviation": 0.8347412155442867,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4226058940496973
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 0,
+                  "startTime": 0,
+                  "endTime": 2.6666666666666665,
+                  "detail": "分段「边 1」平均偏差 0.51 m，峰值 1.00 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.12267489485721,
+              "maxDeviation": 1.0034158655270826,
+              "averageJerk": 4.592438515591871
+            }
+          ]
+        },
+        {
+          "seed": 7,
+          "total": 81.28234542545309,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 81.28234542545309,
+              "components": {
+                "time": 1,
+                "deviation": 0.6022115011409762,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4151371931285781
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.78 m，峰值 0.98 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.12425535500885,
+              "maxDeviation": 0.9859941976582736,
+              "averageJerk": 4.630100222368339
+            }
+          ]
+        },
+        {
+          "seed": 8,
+          "total": 92.15345280407296,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.15345280407296,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4768968536048629
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.088461280838644,
+              "maxDeviation": 0.41480989582366196,
+              "averageJerk": 4.31867066480031
+            }
+          ]
+        },
+        {
+          "seed": 9,
+          "total": 91.97164472682869,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 91.97164472682869,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4647763151219115
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.45 m，峰值 0.51 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.08627284276012,
+              "maxDeviation": 0.510149561380089,
+              "averageJerk": 4.37978974978429
+            }
+          ]
+        },
+        {
+          "seed": 10,
+          "total": 90.78528638131907,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 90.78528638131907,
+              "components": {
+                "time": 1,
+                "deviation": 0.9523478942382775,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.46510593502414327
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.47 m，峰值 0.58 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.07218704156801,
+              "maxDeviation": 0.5759499794131974,
+              "averageJerk": 4.378127606898044
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "gate-01",
+      "levelName": "五门穿越",
+      "difficulty": 3,
+      "course": "gate",
+      "controller": "cascade-pid",
+      "meanScore": 95.8772578613567,
+      "stdScore": 0.6404871427582759,
+      "worstScore": 94.47383630109287,
+      "bestScore": 96.77070128161505,
+      "successfulRuns": 10,
+      "divergedRuns": 0,
+      "divergenceRate": 0,
+      "completedRuns": 10,
+      "completionRate": 1,
+      "windDisturbed": false,
+      "stable": true,
+      "runs": [
+        {
+          "seed": 1,
+          "total": 96.14119160454982,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 96.14119160454982,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7427461069699881
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 45.986941195778066,
+              "maxDeviation": 0.2864000562706175,
+              "averageJerk": 3.1626422687954316
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "total": 94.47383630109287,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 94.47383630109287,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6315890867395249
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 46.13904640640487,
+              "maxDeviation": 0.3703615775122823,
+              "averageJerk": 3.757897084614846
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "total": 96.12436784395838,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 96.12436784395838,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7416245229305591
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 46.00268185142697,
+              "maxDeviation": 0.3708423206951332,
+              "averageJerk": 3.168648441859734
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "total": 96.60135173626546,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 96.60135173626546,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7734234490843636
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 45.956783107506396,
+              "maxDeviation": 0.16765488805798856,
+              "averageJerk": 2.9983626255280846
+            }
+          ]
+        },
+        {
+          "seed": 5,
+          "total": 95.62646170542874,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 95.62646170542874,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7084307803619163
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 46.07698298845775,
+              "maxDeviation": 0.2583916200012285,
+              "averageJerk": 3.3464036126810504
+            }
+          ]
+        },
+        {
+          "seed": 6,
+          "total": 95.62815698527545,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 95.62815698527545,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7085437990183635
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 46.059098604646074,
+              "maxDeviation": 0.40363607835753745,
+              "averageJerk": 3.3457983886530207
+            }
+          ]
+        },
+        {
+          "seed": 7,
+          "total": 95.60472070642312,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 95.60472070642312,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7069813804282086
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 46.01944971569183,
+              "maxDeviation": 0.3661652425269378,
+              "averageJerk": 3.3541652663201917
+            }
+          ]
+        },
+        {
+          "seed": 8,
+          "total": 95.71542206419531,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 95.71542206419531,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7143614709463543
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 46.024959778795946,
+              "maxDeviation": 0.2925640016522948,
+              "averageJerk": 3.314644285881877
+            }
+          ]
+        },
+        {
+          "seed": 9,
+          "total": 96.77070128161505,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 96.77070128161505,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7847134187743365
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 45.977399245720754,
+              "maxDeviation": 0.3543374326454466,
+              "averageJerk": 2.9379039265230364
+            }
+          ]
+        },
+        {
+          "seed": 10,
+          "total": 96.08636838476264,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 96.08636838476264,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.7390912256508422
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 14.2525,
+              "energyMahUsed": 46.0773981381718,
+              "maxDeviation": 0.38137601614594135,
+              "averageJerk": 3.182214453277881
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "urban-wind",
+      "levelName": "城市侧风",
+      "difficulty": 4,
+      "course": "square",
+      "controller": "cascade-pid",
+      "meanScore": 75.87716140359112,
+      "stdScore": 9.538955403099237,
+      "worstScore": 64.64179259305575,
+      "bestScore": 92.70929530161862,
+      "successfulRuns": 10,
+      "divergedRuns": 0,
+      "divergenceRate": 0,
+      "completedRuns": 10,
+      "completionRate": 1,
+      "windDisturbed": true,
+      "stable": true,
+      "runs": [
+        {
+          "seed": 1,
+          "total": 84.13736902413653,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 84.13736902413653,
+              "components": {
+                "time": 1,
+                "deviation": 0.694172121735979,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.45220439871580353
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.61 m，峰值 0.74 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.131747083541946,
+              "maxDeviation": 0.7390600665105996,
+              "averageJerk": 4.443184955229759
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "total": 65.72015032157316,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 65.72015032157316,
+              "components": {
+                "time": 1,
+                "deviation": 0.08357035253484953,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.24205943388012793
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 1.16 m，峰值 1.81 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.29532259600654,
+              "maxDeviation": 1.8710451257747758,
+              "averageJerk": 5.502862954092043
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "total": 73.92411211425062,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 73.92411211425062,
+              "components": {
+                "time": 1,
+                "deviation": 0.2719456049792773,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.47503146598457885
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 1.00 m，峰值 1.13 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.06642805972882,
+              "maxDeviation": 1.13248905745568,
+              "averageJerk": 4.328077077283763
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "total": 74.95975007947425,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 74.95975007947425,
+              "components": {
+                "time": 1,
+                "deviation": 0.32743269224192256,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4515955182284115
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.85 m，峰值 1.24 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 36.97241177706423,
+              "maxDeviation": 1.2369320199640172,
+              "averageJerk": 4.446255298870542
+            }
+          ]
+        },
+        {
+          "seed": 5,
+          "total": 69.74150686047665,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 69.74150686047665,
+              "components": {
+                "time": 1,
+                "deviation": 0.17351836772773777,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.36023651115221267
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 1.10 m，峰值 1.35 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.608737190401584,
+              "maxDeviation": 1.3522635330696309,
+              "averageJerk": 4.906942662340106
+            }
+          ]
+        },
+        {
+          "seed": 6,
+          "total": 64.64179259305575,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 64.64179259305575,
+              "components": {
+                "time": 1,
+                "deviation": 0.023283900818570347,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.2706463381727666
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 1.24 m，峰值 1.80 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.13621796318512,
+              "maxDeviation": 1.7972574421356438,
+              "averageJerk": 5.358710494583062
+            }
+          ]
+        },
+        {
+          "seed": 7,
+          "total": 92.70929530161862,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.70929530161862,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5139530201079079
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 36.80873841990895,
+              "maxDeviation": 0.42363306367971115,
+              "averageJerk": 4.1318110634001055
+            }
+          ]
+        },
+        {
+          "seed": 8,
+          "total": 80.7019549617768,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 80.7019549617768,
+              "components": {
+                "time": 1,
+                "deviation": 0.5321037821593532,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4932906938528648
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 3,
+                  "startTime": 8,
+                  "endTime": 10.666666666666666,
+                  "detail": "分段「边 4」平均偏差 0.82 m，峰值 0.84 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.19101995986684,
+              "maxDeviation": 0.8429314446254893,
+              "averageJerk": 4.236003008017503
+            }
+          ]
+        },
+        {
+          "seed": 9,
+          "total": 85.39895380663896,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 85.39895380663896,
+              "components": {
+                "time": 1,
+                "deviation": 0.7224734051012364,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4891412452738693
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 3,
+                  "startTime": 8,
+                  "endTime": 10.666666666666666,
+                  "detail": "分段「边 4」平均偏差 0.67 m，峰值 0.68 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.0607437168291,
+              "maxDeviation": 0.679882735918715,
+              "averageJerk": 4.25692703715144
+            }
+          ]
+        },
+        {
+          "seed": 10,
+          "total": 66.83672897290987,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 66.83672897290987,
+              "components": {
+                "time": 1,
+                "deviation": 0.07558453008622235,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.32980771471695386
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 1.24 m，峰值 1.43 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.26730698973557,
+              "maxDeviation": 1.4302040297929106,
+              "averageJerk": 5.060383055925158
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "warehouse",
+      "levelName": "仓库巡检",
+      "difficulty": 4,
+      "course": "waypoints",
+      "controller": "cascade-pid",
+      "meanScore": 91.53324962771735,
+      "stdScore": 2.3063931802444175,
+      "worstScore": 85.68818933672911,
+      "bestScore": 93.11298232478366,
+      "successfulRuns": 10,
+      "divergedRuns": 0,
+      "divergenceRate": 0,
+      "completedRuns": 10,
+      "completionRate": 1,
+      "windDisturbed": false,
+      "stable": true,
+      "runs": [
+        {
+          "seed": 1,
+          "total": 92.77244467511598,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.77244467511598,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6386222337557983
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.50502588980987,
+              "maxDeviation": 0.4053149311763458,
+              "averageJerk": 8.056370988445245
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "total": 85.68818933672911,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 85.68818933672911,
+              "components": {
+                "time": 1,
+                "deviation": 0.8341617391829101,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4917072928578172
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 1.9166666666666665,
+                  "endTime": 4.083333333333333,
+                  "detail": "分段「航点 3」平均偏差 0.69 m，峰值 0.78 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.84326820709306,
+              "maxDeviation": 0.7823785604602035,
+              "averageJerk": 9.76010260917134
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "total": 92.69069924388154,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.69069924388154,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6345349621940768
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 1.9166666666666665,
+                  "endTime": 4.083333333333333,
+                  "detail": "分段「航点 3」平均偏差 0.43 m，峰值 0.54 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.528768271986266,
+              "maxDeviation": 0.5437181010621218,
+              "averageJerk": 8.103769937521738
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "total": 93.11298232478366,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 93.11298232478366,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6556491162391823
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.45941942384724,
+              "maxDeviation": 0.42051005824499355,
+              "averageJerk": 7.858914978103363
+            }
+          ]
+        },
+        {
+          "seed": 5,
+          "total": 91.62306401669576,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 91.62306401669576,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5811532008347878
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 1.9166666666666665,
+                  "endTime": 4.083333333333333,
+                  "detail": "分段「航点 3」平均偏差 0.45 m，峰值 0.63 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.85481126434976,
+              "maxDeviation": 0.6250532513913013,
+              "averageJerk": 8.722823345173655
+            }
+          ]
+        },
+        {
+          "seed": 6,
+          "total": 92.31871153046455,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.31871153046455,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6159355765232278
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.579576797373235,
+              "maxDeviation": 0.44229040036263223,
+              "averageJerk": 8.31946182903269
+            }
+          ]
+        },
+        {
+          "seed": 7,
+          "total": 92.88523135979949,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.88523135979949,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6442615679899746
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.51603152685047,
+              "maxDeviation": 0.4352678089123495,
+              "averageJerk": 7.990973201154971
+            }
+          ]
+        },
+        {
+          "seed": 8,
+          "total": 92.35772616822308,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.35772616822308,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6178863084111533
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.64350665720363,
+              "maxDeviation": 0.4731409067667398,
+              "averageJerk": 8.296839735046175
+            }
+          ]
+        },
+        {
+          "seed": 9,
+          "total": 92.44289461361603,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 92.44289461361603,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6221447306808014
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.556190170461534,
+              "maxDeviation": 0.4444925953094698,
+              "averageJerk": 8.24745599891384
+            }
+          ]
+        },
+        {
+          "seed": 10,
+          "total": 89.44055300786434,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 89.44055300786434,
+              "components": {
+                "time": 1,
+                "deviation": 0.8726926660823445,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.6311618177902858
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 2,
+                  "startTime": 4.083333333333333,
+                  "endTime": 6.083333333333333,
+                  "detail": "分段「悬停 3」平均偏差 0.52 m，峰值 0.56 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 15.2525,
+              "energyMahUsed": 50.557462403729716,
+              "maxDeviation": 0.6461804284853694,
+              "averageJerk": 8.142887352992808
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "levelId": "formation",
+      "levelName": "三机编队",
+      "difficulty": 5,
+      "course": "square",
+      "controller": "cascade-pid",
+      "meanScore": 88.06347554642755,
+      "stdScore": 1.9704810362344984,
+      "worstScore": 83.8459528281721,
+      "bestScore": 90.27044251511869,
+      "successfulRuns": 10,
+      "divergedRuns": 0,
+      "divergenceRate": 0,
+      "completedRuns": 10,
+      "completionRate": 1,
+      "windDisturbed": false,
+      "stable": true,
+      "runs": [
+        {
+          "seed": 1,
+          "total": 90.05142222681603,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 89.99620516279008,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.49981025813950364
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.080552299270096,
+              "maxDeviation": 0.4091226561485408,
+              "averageJerk": 4.203127422146951
+            },
+            {
+              "index": 1,
+              "total": 90.06659864825086,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5033299324125426
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.10547910856565,
+              "maxDeviation": 0.48002603677539213,
+              "averageJerk": 4.1853790959226345
+            },
+            {
+              "index": 2,
+              "total": 90.09146286940712,
+              "components": {
+                "time": 1,
+                "deviation": 0.9626069468235607,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5419661966467954
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.49 m，峰值 0.56 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.0776386617444,
+              "maxDeviation": 0.5628518356419536,
+              "averageJerk": 3.9905516861901087
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "total": 83.8459528281721,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 75.90833142797703,
+              "components": {
+                "time": 1,
+                "deviation": 0.506291976396029,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.28912459500282284
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.82 m，峰值 1.41 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.24025378758489,
+              "maxDeviation": 1.4431922259656849,
+              "averageJerk": 5.2655319488327565
+            },
+            {
+              "index": 1,
+              "total": 86.6599717296079,
+              "components": {
+                "time": 1,
+                "deviation": 0.8471014565881999,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.48589712989219574
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.52 m，峰值 0.82 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.05724824022649,
+              "maxDeviation": 0.8211447838628543,
+              "averageJerk": 4.27328582879995
+            },
+            {
+              "index": 2,
+              "total": 88.96955532693138,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.44847776634656905
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.08633095336922,
+              "maxDeviation": 0.4426767698866708,
+              "averageJerk": 4.46197688933398
+            }
+          ]
+        },
+        {
+          "seed": 3,
+          "total": 88.2792487325947,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 90.2963050852707,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5148152542635347
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.068519266298395,
+              "maxDeviation": 0.25359765576212095,
+              "averageJerk": 4.127463157347254
+            },
+            {
+              "index": 1,
+              "total": 91.6542059365727,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5827102968286344
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.0510259451573,
+              "maxDeviation": 0.35512997453794215,
+              "averageJerk": 3.7850952928861004
+            },
+            {
+              "index": 2,
+              "total": 82.88723517594069,
+              "components": {
+                "time": 1,
+                "deviation": 0.697392477263335,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4469692815336994
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.77 m，峰值 0.81 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.08706577534804,
+              "maxDeviation": 0.8105158052353703,
+              "averageJerk": 4.469583582023789
+            }
+          ]
+        },
+        {
+          "seed": 4,
+          "total": 87.85849104510135,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 91.10000484770305,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5550002423851519
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 0,
+                  "startTime": 0,
+                  "endTime": 2.6666666666666665,
+                  "detail": "分段「边 1」平均偏差 0.28 m，峰值 0.51 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.050892376023214,
+              "maxDeviation": 0.5061843882454418,
+              "averageJerk": 3.924826145176545
+            },
+            {
+              "index": 1,
+              "total": 83.00268327377273,
+              "components": {
+                "time": 1,
+                "deviation": 0.6995163234879708,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.45061784020066553
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.70 m，峰值 1.07 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.162112215522455,
+              "maxDeviation": 1.095990653164467,
+              "averageJerk": 4.451185342741846
+            },
+            {
+              "index": 2,
+              "total": 89.47278501382829,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4736392506914145
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.08197755405984,
+              "maxDeviation": 0.35398883682517,
+              "averageJerk": 4.335097468740677
+            }
+          ]
+        },
+        {
+          "seed": 5,
+          "total": 90.27044251511869,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 90.55808986743767,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5279044933718835
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.09179427167364,
+              "maxDeviation": 0.4709647632864789,
+              "averageJerk": 4.061459297983737
+            },
+            {
+              "index": 1,
+              "total": 89.39956514821421,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4699782574107101
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.04977083757666,
+              "maxDeviation": 0.4376699203737258,
+              "averageJerk": 4.35355841086498
+            },
+            {
+              "index": 2,
+              "total": 90.85367252970416,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5426836264852073
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.05922550911234,
+              "maxDeviation": 0.2688354842656512,
+              "averageJerk": 3.98693397107575
+            }
+          ]
+        },
+        {
+          "seed": 6,
+          "total": 87.16111925278777,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 85.14688726371739,
+              "components": {
+                "time": 1,
+                "deviation": 0.8347420286721273,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4226023345137418
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 0,
+                  "startTime": 0,
+                  "endTime": 2.6666666666666665,
+                  "detail": "分段「边 1」平均偏差 0.51 m，峰值 1.00 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.122673773302694,
+              "maxDeviation": 1.0034145035074766,
+              "averageJerk": 4.592456464924805
+            },
+            {
+              "index": 1,
+              "total": 88.49528348032494,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4247641740162464
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.075117126064704,
+              "maxDeviation": 0.4021674382486552,
+              "averageJerk": 4.581555162770519
+            },
+            {
+              "index": 2,
+              "total": 87.84118701432095,
+              "components": {
+                "time": 1,
+                "deviation": 0.920115629459471,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.47194372125657635
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.11295710766116,
+              "maxDeviation": 0.4778054503161337,
+              "averageJerk": 4.343647353530571
+            }
+          ]
+        },
+        {
+          "seed": 7,
+          "total": 86.00805156672645,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 80.34699409342477,
+              "components": {
+                "time": 1,
+                "deviation": 0.6022128782285736,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.41513682644266425
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.78 m，峰值 0.98 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.124254712522784,
+              "maxDeviation": 0.9859920008753804,
+              "averageJerk": 4.630102071420472
+            },
+            {
+              "index": 1,
+              "total": 88.25661721793705,
+              "components": {
+                "time": 1,
+                "deviation": 0.937104034049724,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.47572682684712786
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.42 m，峰值 0.77 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.04159633121928,
+              "maxDeviation": 0.7717552250441218,
+              "averageJerk": 4.324570647292022
+            },
+            {
+              "index": 2,
+              "total": 89.42054338881753,
+              "components": {
+                "time": 1,
+                "deviation": 0.979549216007816,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4914779534330605
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 0,
+                  "startTime": 0,
+                  "endTime": 2.6666666666666665,
+                  "detail": "分段「边 1」平均偏差 0.40 m，峰值 0.75 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.10420111680324,
+              "maxDeviation": 0.7479552483162613,
+              "averageJerk": 4.245143941477494
+            }
+          ]
+        },
+        {
+          "seed": 8,
+          "total": 88.72977993305072,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 89.53799851148078,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4768999255740386
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.08846045863523,
+              "maxDeviation": 0.4148071232380556,
+              "averageJerk": 4.318655174073938
+            },
+            {
+              "index": 1,
+              "total": 90.79763648402512,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5398818242012555
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.07114133150946,
+              "maxDeviation": 0.377815004414142,
+              "averageJerk": 4.00106235259461
+            },
+            {
+              "index": 2,
+              "total": 85.85370480364625,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.29268524018231223
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.142723532122005,
+              "maxDeviation": 0.4192110302253637,
+              "averageJerk": 5.247577022520768
+            }
+          ]
+        },
+        {
+          "seed": 9,
+          "total": 89.45058792665525,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 89.2956078393914,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4647803919695694
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.45 m，峰值 0.51 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.08627258006692,
+              "maxDeviation": 0.5101478321203173,
+              "averageJerk": 4.3797691918529065
+            },
+            {
+              "index": 1,
+              "total": 90.23583020542927,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5117915102714634
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.06036278516955,
+              "maxDeviation": 0.266251664648809,
+              "averageJerk": 4.142710703178749
+            },
+            {
+              "index": 2,
+              "total": 88.82032573514502,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4410162867572508
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.04098098265829,
+              "maxDeviation": 0.28187684763567855,
+              "averageJerk": 4.499602181788373
+            }
+          ]
+        },
+        {
+          "seed": 10,
+          "total": 88.97965943725262,
+          "diverged": false,
+          "aircraft": [
+            {
+              "index": 0,
+              "total": 88.3491798699171,
+              "components": {
+                "time": 1,
+                "deviation": 0.9523493106156891,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.4651096828801655
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 1,
+                  "startTime": 2.6666666666666665,
+                  "endTime": 5.333333333333333,
+                  "detail": "分段「边 2」平均偏差 0.47 m，峰值 0.58 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.07218620906505,
+              "maxDeviation": 0.5759477612958163,
+              "averageJerk": 4.378108707941446
+            },
+            {
+              "index": 1,
+              "total": 90.10543086455849,
+              "components": {
+                "time": 1,
+                "deviation": 1,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.5052715432279239
+              },
+              "failures": [],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.02114184526262,
+              "maxDeviation": 0.3107904428035407,
+              "averageJerk": 4.175588319993164
+            },
+            {
+              "index": 2,
+              "total": 88.4843675772823,
+              "components": {
+                "time": 1,
+                "deviation": 0.9334159896104302,
+                "energy": 1,
+                "collision": 1,
+                "smooth": 0.49080238925368425
+              },
+              "failures": [
+                {
+                  "kind": "deviation",
+                  "segment": 0,
+                  "startTime": 0,
+                  "endTime": 2.6666666666666665,
+                  "detail": "分段「边 1」平均偏差 0.43 m，峰值 0.75 m"
+                }
+              ],
+              "diverged": false,
+              "crashed": false,
+              "impactSpeed": 0,
+              "completionTime": 11.2525,
+              "energyMahUsed": 37.1014299239486,
+              "maxDeviation": 0.7469481037615988,
+              "averageJerk": 4.24855054462054
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

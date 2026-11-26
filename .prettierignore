@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-core/
+coverage/
+artifacts/
+*.tsbuildinfo
+_qgc-*.log

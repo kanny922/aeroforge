@@ -1,0 +1,19 @@
+{
+  "id": "gate-01",
+  "name": "五门穿越",
+  "difficulty": 3,
+  "course": "gate",
+  "durationSeconds": 15,
+  "drone": { "mass": 1.5, "batteryMah": 5000 },
+  "wind": { "mean": [0, 0, 0], "turbulenceSigma": 0 },
+  "obstacles": [
+    { "kind": "ringGate", "center": [4, 0] },
+    { "kind": "ringGate", "center": [7, 0] },
+    { "kind": "ringGate", "center": [10, 0] },
+    { "kind": "ringGate", "center": [13, 0] },
+    { "kind": "ringGate", "center": [16, 0] }
+  ],
+  "scoring": {
+    "weights": { "time": 0.2, "deviation": 0.25, "energy": 0.15, "collision": 0.25, "smooth": 0.15 }
+  }
+}

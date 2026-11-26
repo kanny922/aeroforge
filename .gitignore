@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-core/
+*.tsbuildinfo
+coverage/
+artifacts/
+logs/
+
+*.qoder.site
